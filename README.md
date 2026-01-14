@@ -134,12 +134,12 @@ const developer = {
 
 ## 📫 Restons connectés
 
-<div align="center">
+<!-- <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://chancel-portfolio.zoerohisarl.com/)
 
 
-</div>
+</div> -->
 
 ---
 
